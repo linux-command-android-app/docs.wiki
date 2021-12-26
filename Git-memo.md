@@ -1,3 +1,4 @@
+```
  2293  git commit --allow-empty -m "first commit"\n
  2294  git push origin main
  2295* ghq get https://github.com/kokoichi206/private-files.git
@@ -153,3 +154,4 @@
  2445  ls
  2446  git checkout gh-pages
  2447  git history
+```
